@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "Hello on branch dev"
+echo "Hello, on branch dev"
